@@ -111,4 +111,4 @@ Edits to files that also exist upstream. New files don't need a row.
 | Files | Change | Why |
 |---|---|---|
 | `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `docs/README.md` | Fork notes and links to this page | Tell people and agents that this is a fork and how it's maintained |
-| `src/mac/shaders/pathtrace_medium_tracking.metal.inc` | Mark `hetero_transmittance` `__attribute__((noinline))` | Work around a Metal inliner miscompile on Apple M1 Max / macOS 27 that triggered a phantom first DDA collision in `visibility_skipped` on the TLAS-hull fallback path (`pathtrace_volume_boundary_tests.blood`) |
+| `src/mac/shaders/pathtrace_medium_tracking.metal.inc` | Mark `hetero_transmittance` `__attribute__((noinline))` | Work around a Metal inliner miscompile on Apple M1 Max / macOS 27 that triggered a phantom first DDA collision in `visibility_skipped` on the TLAS-hull fallback path ([upstream #629](https://github.com/anomalyco/bloodshot/issues/629)) |
