@@ -40,7 +40,14 @@ gh repo set-default theodoreiulian/bloodshot
 
 ## Syncing a release
 
-Sync when upstream publishes a `vX.Y.Z` release. Merge the release tag; take `upstream/dev` only
+Check regularly for new `vX.Y.Z` releases from `anomalyco/bloodshot` (especially before starting
+larger work or after a week or two away):
+
+```sh
+gh release view --repo anomalyco/bloodshot --json tagName,publishedAt
+```
+
+Sync when a newer release is out. Merge the release tag; take `upstream/dev` only
 when we need a fix that hasn't been released yet. Merge instead of rebasing, so published history
 stays intact.
 

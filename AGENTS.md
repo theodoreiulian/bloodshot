@@ -10,7 +10,7 @@ scrubs live, and renders frame-exact 60 fps picture and sound.
 and workflow. Read [docs/fork.md](docs/fork.md) before branching, editing upstream files or syncing.
 
 - Our main branch is `main`. Base branches and worktrees on it; never commit to `dev`, which copies upstream.
-- When upstream publishes a release, merge its tag and adapt our changes to the new version.
+- Regularly check for new releases from `anomalyco/bloodshot` (`gh release view --repo anomalyco/bloodshot` or `git fetch upstream --tags`) — especially before starting larger work — and let the user know when a newer release is available so we can merge its tag and adapt our changes.
 - Prefer new files to edits in upstream files, and list such edits under "Our changes" in `docs/fork.md`.
 - The fork is public. Commit no private files, and leave exports in `target/`.
 - Pass `--repo theodoreiulian/bloodshot` to `gh` when creating pull requests or issues, so they don't go upstream.
