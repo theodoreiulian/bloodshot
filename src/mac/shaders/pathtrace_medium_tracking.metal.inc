@@ -115,7 +115,9 @@ inline bool medium_collision(thread MediumDDA &d, device const MapBank &bank, de
     return d.t < reach;
 }
 
-inline float3 hetero_transmittance(device const MapBank &bank, device const HeteroMedium &m,
+// Keep out-of-line so Metal's inliner does not miscompile the first DDA step
+// inside visibility_skipped's TLAS-hull loop on Apple Silicon (M1 Max / macOS 27).
+__attribute__((noinline)) float3 hetero_transmittance(device const MapBank &bank, device const HeteroMedium &m,
                                    device const Object &o, float time, float3 origin, float3 dir,
                                    float dist, uint key) {
     if (dist <= 0.f) return float3(1.f);
