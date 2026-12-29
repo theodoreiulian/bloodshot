@@ -6,6 +6,15 @@ simulation, non-linear timelines, linear EXR plates, AgX film grading, and BS.17
 Every film is a pure function `t_ns -> Frame`: one executable checks itself on the CPU,
 scrubs live, and renders frame-exact 60 fps picture and sound.
 
+**This is a fork** of [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot), adapted to our machine
+and workflow. Read [docs/fork.md](docs/fork.md) before branching, editing upstream files or syncing.
+
+- Our main branch is `main`. Base branches and worktrees on it; never commit to `dev`, which copies upstream.
+- Regularly check for new releases from `anomalyco/bloodshot` (`gh release view --repo anomalyco/bloodshot` or `git fetch upstream --tags`) — especially before starting larger work — and let the user know when a newer release is available so we can merge its tag and adapt our changes.
+- Prefer new files to edits in upstream files, and list such edits under "Our changes" in `docs/fork.md`.
+- The fork is public. Commit no private files, and leave exports in `target/`.
+- Pass `--repo theodoreiulian/bloodshot` to `gh` when creating pull requests or issues, so they don't go upstream.
+
 Layout: the engine (`src/` minus `src/examples/`), native platform hosts (`src/mac/`, `src/linux/`,
 `src/win/`), the films (`src/examples/`), and the repo's own commands and checks (`tools/`, `std` only; nested folders with their own `workspace.blood` stay standalone).
 
