@@ -8,6 +8,7 @@
 | Edit a take, assemble a timeline or use a live Blender scene | [Editing and playback](editing.md) |
 | Track a surface, apply a foreground matte or print on fabric | [Cloth tracking and compositing](cloth.md) |
 | Direct a shot, light a set or mix a score | [Filmmaking guide](../skills/bloodshot/SKILL.md) |
+| Work on this fork or sync an upstream release | [This fork](fork.md) |
 | Work on the engine | [Architecture](../ARCHITECTURE.md), [style & DSL guide](style.md), [glossary](GLOSSARY.md), [contributor guide](../AGENTS.md) |
 
 Run `./scripts/bloodshot help` for commands. In OpenCode, load the `bloodshot` skill

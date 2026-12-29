@@ -1,5 +1,8 @@
 # Contributing to Bloodshot
 
+> This is a personal fork; see [how it works](docs/fork.md). The policy below is upstream's, and
+> bugs in Bloodshot itself belong in [upstream's issues](https://github.com/anomalyco/bloodshot/issues).
+
 Bloodshot does not accept external pull requests. Pull request creation is restricted to repository collaborators.
 
 You are welcome to open an issue for:

@@ -10,6 +10,12 @@
 
 </div>
 
+> [!NOTE]
+> This is a personal fork of [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot), adapted
+> to its owner's machine and workflow and synced with upstream releases. The install script, Homebrew and
+> AUR packages below install upstream's build; [build from source](#build-from-source) to use this fork.
+> See [how the fork works](docs/fork.md).
+
 > [!WARNING]
 > **Bloodshot is early (`0.1.0`) and will change a lot, with no backward compatibility before `1.0`.**
 > It targets Blood `0.0.23`.
